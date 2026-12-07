@@ -26,7 +26,7 @@ On GitHub I play around with agentic engineering, automation tools, civic tech, 
   - **CRM systems** - evaluation, implementation, RFP lifecycle
   - **Cloud infrastructure** - Cloudflare, Google Cloud
   - **Jira administration** - workflows, automation, project setup
-  - **Windows modding & scripting** - Windhawk, AutoHotkey, PowerShell, Python
+  - **Modding & scripting** - Windhawk, AutoHotkey, PowerShell, Python
   - **Civic tech** - open data, government transparency projects
 
 - ❤️ I **enjoy** building small self-contained tools that eliminate repetitive work. 
