@@ -8,7 +8,7 @@ On GitHub I play around with agentic engineering, automation tools, civic tech, 
 | Project | Description |
 |---|---|
 | 🖥️ [Windows 11 Multi-Monitor OSD](https://github.com/stoilms/windhawk-multi-monitor-osd) | Windhawk mod that mirrors Windows 11's native volume, brightness, and keyboard-action On-Screen Display across multiple monitors, with display modes, fullscreen hiding, and per-monitor filtering. 🆕 Available in the [official Windhawk mods gallery](https://windhawk.net/mods/win11-multi-monitor-osd) |
-| 💾 ['Size on disk' column in Windows Explorer](https://github.com/stoilms/windhawk-explorer-size-on-disk-column) | Windhawk mod that adds a "Size on disk" column to File Explorer's details view for files and folders, matching the Properties dialog. Folder sizes are calculated in the background, and OneDrive files are never downloaded. 🆕 Now part of the [official Windhawk online mods catalog](https://github.com/ramensoftware/windhawk-mods) |
+| 💾 ['Size on disk' column in Windows Explorer](https://github.com/stoilms/windhawk-explorer-size-on-disk-column) | Windhawk mod that adds a "Size on disk" column to File Explorer's details view for files and folders, matching the Properties dialog. Folder sizes are calculated in the background, and OneDrive files are never downloaded. Available in the [official Windhawk mods gallery](https://windhawk.net/mods/explorer-size-on-disk-column) |
 | ⌨️ [Symbol Key](https://github.com/stoilms/symbol-key) | AutoHotkey script for typing special symbols (currencies, arrows, etc.) with ease |
 | 🖱️ [ClickerOverride Improved](https://github.com/stoilms/ClickerOverride-Improved) | AutoHotkey script that redirects presentation clicker buttons to any background window (PowerPoint, Pympress, etc.) |
 | 🪟 [Window Resize Lock](https://github.com/stoilms/WindowResizeLock) | AutoHotkey script that locks selected windows so edge-dragging and the maximize button no longer change their size |
@@ -26,14 +26,13 @@ On GitHub I play around with agentic engineering, automation tools, civic tech, 
   - **CRM systems** - evaluation, implementation, RFP lifecycle
   - **Cloud infrastructure** - Cloudflare, Google Cloud
   - **Jira administration** - workflows, automation, project setup
-  - **Web scraping & data extraction** - Python, API integration
+  - **Windows modding & scripting** - Windhawk, AutoHotkey, PowerShell, Python
   - **Civic tech** - open data, government transparency projects
 
 - ❤️ I **enjoy** building small self-contained tools that eliminate repetitive work. 
 - 🚁 Outside of IT work I fly drones, lift weights, and plan trips.
-- 📫 Open to collaboration on automation and civic projects.
 
 - ⚙️ My Principles
-  - Good documentation is part of the work, not an afterthought
+  - Good documentation is part of the work
   - Polish is appreciated - always put in the extra effort if possible
   - AI can be useful - just use it wisely
