@@ -12,12 +12,12 @@ On GitHub I play around with agentic engineering, automation tools, civic tech, 
 | ⌨️ [Symbol Key](https://github.com/stoilms/symbol-key) | AutoHotkey script for typing special symbols (currencies, arrows, etc.) with ease |
 | 🖱️ [ClickerOverride Improved](https://github.com/stoilms/ClickerOverride-Improved) | AutoHotkey script that redirects presentation clicker buttons to any background window (PowerPoint, Pympress, etc.) |
 | 🪟 [Window Resize Lock](https://github.com/stoilms/WindowResizeLock) | AutoHotkey script that locks selected windows so edge-dragging and the maximize button no longer change their size |
-| 📋 [Airtable Export Improved](https://github.com/stoilms/airtable-export-improved) | Export your Airtable bases to YAML, JSON, Excel, and SQLite, and download attachments too! |
-| 📤 [Zoom Registrant Export](https://github.com/stoilms/zoom-registrant-export) | Export all Zoom meeting registrants with personal join links to CSV via the Zoom API |
-| 📖 [Homer's *The Odyssey* companion ebook](https://github.com/stoilms/odyssey-ebook-michael-caine-elevenlabs-narration) | Audiobook-style ebook of Homer's Odyssey with Michael Caine-style narration generated via ElevenLabs |
+| 📋 [Airtable Export Improved](https://github.com/stoilms/airtable-export-improved) | Python package to export Airtable bases to YAML, JSON, Excel, and SQLite, with attachment downloading |
+| 📤 [Zoom Registrant Export](https://github.com/stoilms/zoom-registrant-export) | PowerShell script to export Zoom meeting registrants (including personal join links) to CSV via the Zoom API |
 | 🔋 [Hibernate Fixer](https://github.com/stoilms/Hibernate-Fixer) | PowerShell script that diagnoses Windows hibernation blockers and fixes them automatically |
 | ☁️ [Cloudflare Cache Purge](https://github.com/stoilms/cloudflare-cache-purge) | One-command PowerShell script to purge your Cloudflare zone cache |
 | ⏱️ [Chrome Profile Title Suffix](https://github.com/stoilms/chrome-profile-title-suffix) | Chrome extension that adds a per-profile suffix to page titles, so time trackers like Toggl can tell your work and personal Chrome profiles apart by window title |
+| 📖 [Homer's *The Odyssey* companion ebook](https://github.com/stoilms/odyssey-ebook-michael-caine-elevenlabs-narration) | Audiobook-style ebook of Homer's Odyssey with Michael Caine-style narration generated via ElevenLabs |
 
 ### Ask me about
   - **Google Workspace management and automation** - Admin Console, Apps Script, Drive, Sheets
